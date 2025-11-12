@@ -1,0 +1,173 @@
+/* Основной контейнер страницы */
+.deposit-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f7fb;
+  font-family: 'Roboto', sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color:#007bff ;
+}
+
+/* Карточка депозита */
+.deposit-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+  text-align: center;
+  font-size: 16px;
+  box-sizing: border-box;
+  overflow: hidden;
+  margin-bottom: 20%;
+}
+
+/* Заголовок */
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+  word-wrap: break-word;
+}
+
+/* Контейнер для QR-кода */
+.qr-code-container {
+  margin: 5px 0;
+  padding: 15px;
+  border: 1px solid #007bff34;
+  border-radius: 12px;
+  display: inline-block;
+  width: 100%;
+  max-width: 250px;
+  box-sizing: border-box;
+}
+
+/* Картинка QR-кода */
+.qr-code {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+/* Контейнер для адреса */
+.address-container {
+  margin-top: 15px;
+}
+
+/* Текст адреса */
+.address-text {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 13px;
+  word-wrap: break-word;
+}
+
+/* Обертка для адреса и кнопки */
+
+
+/* Сам адрес */
+.address {
+  font-size: 14px;
+  color: #5f6f78;
+  background-color: #eef2f7;
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Кнопка копирования */
+.copy-button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-top: 6%;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.copy-button:hover {
+  background-color: #0056b3;
+}
+
+/* Контейнер для подсказок */
+.hint-container {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  text-align: left;
+  font-size: 14px;
+  color: #5f6f78;
+  line-height: 1.5;
+}
+
+/* Заголовок подсказок */
+.hint-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Текст подсказки */
+.hint-text {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 480px) {
+  .deposit-card {
+    padding: 20px;
+    max-width: 95%;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .qr-code-container {
+    max-width: 30%;
+  }
+  .qr-code-container > img{
+    width:40%;
+  }
+
+  .address {
+    font-size: 12px;
+    max-width: 180px;
+  }
+
+  .copy-button {
+    font-size: 12px;
+    padding: 8px 16px;
+  }
+
+  .hint-container {
+    padding: 15px;
+    font-size: 12px;
+  }
+
+  .hint-title {
+    font-size: 16px;
+  }
+
+  .hint-text {
+    font-size: 12px;
+  }
+}
