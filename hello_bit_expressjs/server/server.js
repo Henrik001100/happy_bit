@@ -52,21 +52,15 @@ app.use('/api', (req, res, next) => {
   csrfProtection(req, res, next);
 }, authRoutes);
 
-// ✅ Serve React static files from `build` (production)
-/// Путь к статическим файлам
-// Путь к статическим файлам (сборка React)
-
-// Отдаём index.html для всех остальных маршрутов (для SPA)
-// app.get('*', (req, res) => {
-  //   res.sendFile(path.join(buildPath, 'index.html'));
-  // });
-  
-  // 🚪 Root route
-const buildPath = path.join(__dirname, '..', 'hello_bit_copy_1', 'build');
+// Путь к React build
+const buildPath = '/home/ethicalhacker/Desktop/hello-bit-copy_2/hello-bit-copy_1/build'
 app.use(express.static(buildPath));
+console.log(buildPath)
+// Любой GET-запрос отдаёт index.html (для SPA)
 app.get('/', (req, res) => {
-  res.sendFile(path.join(buildPath, 'index.html'))
-})
+  res.sendFile(path.join(buildPath, 'index.html'));
+});
+
 
 // Все маршруты для платежей
 app.use('/api/binance', paymentRoutes);
